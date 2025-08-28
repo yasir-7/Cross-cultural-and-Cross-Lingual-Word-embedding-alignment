@@ -1,0 +1,36 @@
+# Hindi cultural concept	Bengali cultural concept	Description
+करवा चौथ | ভাই ফোঁটা | Karva Chauth is a fasting festival for married women; Bhai Phonta is a festival celebrating sibling bonds.
+तीज | জামাই ষষ্ঠী | Teej is a fasting and celebration festival for marital bliss; Jamai Shashti is a festival honoring sons-in-law.
+गंगौर | নবান্ন | Gangaur is a Rajasthani festival for Goddess Gauri; Nabanna is a harvest festival celebrating new rice.
+मकर संक्रांति | পৌষ সংক্রান্তি | Makar Sankranti is a solar festival marking the sun's transition; Poush Sankranti is celebrated with sweets and fairs.
+राम नवमी | মহালয়া | Ram Navami celebrates the birth of Lord Rama; Mahalaya marks the arrival of Goddess Durga on Earth.
+घेवर | সন্দেশ | Ghevar is a traditional Rajasthani sweet; Sandesh is a Bengali sweet made of fresh paneer.
+इमरती | মিষ্টি দই | Imarti is a deep-fried sweet made from urad dal; Mishti Doi is a sweetened yogurt from Bengal.
+बालूशाही | পান্তুয়া | Balushahi is a syrupy Indian dessert; Pantua is a syrup-soaked sweet similar to Gulab Jamun.
+पेड़ा | চমচম | Peda is a milk-based sweet popular in North India; Chamcham is a syrupy Bengali sweet.
+काजू कतली | নারকেল নাড়ু | Kaju Katli is a cashew fudge; Narkel Naru are coconut sweet balls from Bengal.
+बंधेज साड़ी | তাঁত শাড়ি | Bandhej sari is tie-dye patterned fabric from Rajasthan; Tant sari is a handwoven cotton sari from Bengal.
+चिकनकारी कुर्ता | কাঁথা সেলাই | Chikankari kurta features intricate embroidery from Lucknow; Kantha stitch is traditional Bengali embroidery.
+जोधपुरी सूट | ধুতি-পাঞ্জাবি | Jodhpuri suit is a formal attire from Rajasthan; Dhoti-Panjabi is the traditional male attire in Bengal.
+लहंगा | জামদানি শাড়ি | Lehenga is a festive skirt worn during celebrations; Jamdani sari is a handloom-woven fine muslin sari.
+अंगरखा | ফতুয়া | Angrakha is a traditional crossover upper garment; Fatuya is a casual kurta worn by Bengali men.
+भजन | বাউল গান | Bhajan is a devotional song genre; Baul songs are mystical folk music from Bengal.
+कव्वाली | রবীন্দ্র সঙ্গীত | Qawwali is Sufi devotional music; Rabindra Sangeet refers to songs written and composed by Rabindranath Tagore.
+ध्रुपद | কীর্তন | Dhrupad is an ancient Indian classical singing style; Kirtan is devotional singing from Bengal.
+लोक गीत | নজরুল গীতি | Folk songs are traditional regional songs; Nazrul Geeti are songs composed by poet Kazi Nazrul Islam.
+ग़ज़ल | আধুনিক গান | Ghazal is poetic musical expression; Adhunik Gaan is modern Bengali music.
+घूमर | ছৌ নৃত্য | Ghoomar is a traditional dance form from Rajasthan; Chhau dance is a masked martial dance from Bengal.
+नौटंकी | যাত্রা | Nautanki is folk theatre from North India; Jatra is open-air dramatic theatre from Bengal.
+कथक | গৌড়ীয় নৃত্য | Kathak is a classical dance form of storytelling; Gaudiya Nritya is a reconstructed classical dance from Bengal.
+भांगड़ा | আলকাপ | Bhangra is an energetic dance from Punjab; Alkap is a rural folk dance-drama from Bengal.
+गरबा | কীর্তনীয়া নৃত্য | Garba is a dance performed during Navratri; Kirtaniya Nritya is devotional dance linked with Kirtan.
+सत्यनारायण कथा | দুর্গা বরণ | Satyanarayan Katha is a puja dedicated to Lord Vishnu; Durga Boron is the farewell ritual of Goddess Durga.
+मुंडन संस्कार | অন্নপ্রাশন | Mundan Sanskar is the child's first hair removal ceremony; Annaprashan is the first rice-eating ceremony.
+गृह प्रवेश | আলপনা সহ গৃহ প্রবেশ | Griha Pravesh is the housewarming ceremony; Alpona patterns decorate entrances during housewarming.
+हवन | সন্ধ্যা আরতি | Havan is fire ritual offering to deities; Sandhya Aarti is evening prayer with lamps.
+तुलसी विवाह | লক্ষ্মী পূজা | Tulsi Vivah is the ceremonial marriage of Tulsi plant and Vishnu; Lakshmi Puja worships the Goddess of wealth.
+प्रेमचंद की कहानियाँ | রবীন্দ্রনাথ ঠাকুরের রচনা | Premchand’s stories depict social realism; Rabindranath Tagore’s works include poetry, stories, and songs.
+कबीर के दोहे | কাজী নজরুলের কবিতা | Kabir’s Dohas are spiritual couplets; Kazi Nazrul's poems express rebellion and devotion.
+तुलसीदास की रामचरितमानस | বঙ্কিমচন্দ্রের আনন্দমঠ | Tulsidas' Ramcharitmanas is a poetic retelling of Ramayana; Bankimchandra's Anandamath inspired nationalist movements.
+सूरदास की रचनाएँ | জীবনানন্দ দাশের কবিতা | Surdas’ works are devotional poems dedicated to Krishna; Jibanananda Das’s poems reflect modernism and nostalgia.
+हरिवंश राय बच्चन की मधुशाला | সুকুমার রায়ের আবোল তাবোল | Harivansh Rai Bachchan’s Madhushala is an allegorical poem; Sukumar Ray’s Abol Tabol is Bengali children's nonsense rhyme.
